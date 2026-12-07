@@ -1,12 +1,23 @@
-# COLORmesc
+# COLORmesc — After Effects & EffectCraft
 
-A compact color palette and find-and-replace panel for **Adobe After Effects**, by Thomas Euvrie.
+A compact color palette and find-and-replace panel for **Adobe After Effects and EffectCraft**, by Thomas Euvrie.
 
 Import your colors, apply them to your artwork, and keep a project palette available across compositions.
 
 <img src="colormesc.jpg" alt="COLORmesc panel with swatches, palette tools and find-and-replace fields" width="202">
 
-**Current version: 2.4.2** · [Download COLORmesc.jsx](https://tomaever.com/freebies/COLORmesc.jsx?v=2.4.2) · [Portfolio](https://tomaever.com/freebies)
+## Downloads
+
+Choose the script for your application; the two files are separate adaptations.
+
+| Application | Version | Download |
+| --- | --- | --- |
+| Adobe After Effects | 2.4.2 | [COLORmesc.jsx](https://raw.githubusercontent.com/themesser/COLORmesc/main/COLORmesc.jsx) |
+| EffectCraft | 2.4.2-ec.2 | [COLORmesc EffectCraft.jsx](https://raw.githubusercontent.com/themesser/COLORmesc/main/COLORmesc%20EffectCraft.jsx) |
+
+[Portfolio](https://tomaever.com/freebies) · [EffectCraft notes](EFFECTCRAFT.md)
+
+The EffectCraft variant uses an integrated RGB/hex dialog. EffectCraft's native color picker is not currently exposed to JSX panels. Swatch clicks, Shift-click editing, manual color addition, composition color reading and hex editing were confirmed working by the user in EffectCraft 0.26. Full parity across all layer types and expressions has not been verified.
 
 ## Features
 
@@ -19,7 +30,7 @@ Import your colors, apply them to your artwork, and keep a project palette avail
 - Store the palette inside the After Effects project so it can be reloaded across compositions.
 - Wrap palette swatches and tools to fit a narrow panel.
 
-## Installation
+## Installation — After Effects
 
 1. Download `COLORmesc.jsx`.
 2. Copy it into the **Scripts/ScriptUI Panels** folder of your After Effects installation.
@@ -33,6 +44,14 @@ For example, on macOS with After Effects 2026:
 ```
 
 The script uses ExtendScript and ScriptUI. It has been developed with After Effects 2026 on macOS; other versions and platforms have not been verified.
+
+## Installation — EffectCraft
+
+1. Download `COLORmesc EffectCraft.jsx`.
+2. In EffectCraft, choose **File → Scripts → Install ScriptUI Panel…** and select that file.
+3. Open **Window → COLORmesc EffectCraft** (the menu may include `.jsx`).
+
+Alternatively, copy the file to `Scripts/ScriptUI Panels/` inside EffectCraft's settings folder. Close and reopen an existing panel after updating. Use the EffectCraft variant in this application; the After Effects file uses Adobe-specific APIs.
 
 ## Using the palette
 
@@ -55,6 +74,6 @@ Save the `.aep` to retain palette changes. COLORmesc stores its palette in a ded
 
 ## Source
 
-The complete script is in [`COLORmesc.jsx`](COLORmesc.jsx). No build step is required.
+The After Effects script is in [`COLORmesc.jsx`](COLORmesc.jsx); the EffectCraft adaptation is in [`COLORmesc EffectCraft.jsx`](COLORmesc%20EffectCraft.jsx). No build step is required.
 
 This repository publishes version 2.4.2, previously named Replace Colors. Later versions of the interface removed the displayed version label; the version remains in the source.
